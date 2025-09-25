@@ -1,0 +1,14 @@
+{
+  "settings": {
+    "work_duration": 25,
+    "short_break_duration": 5,
+    "long_break_duration": 15,
+    "sessions_before_long_break": 4
+  },
+  "stats": {
+    "completed_sessions": 0,
+    "total_work_time": 0,
+    "total_break_time": 0
+  },
+  "session_history": []
+}
